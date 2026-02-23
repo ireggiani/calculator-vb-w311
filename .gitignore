@@ -1,0 +1,10 @@
+# VB3 temporary files
+*.OBJ
+*.EXE
+*.PDB
+*.LOG
+
+# Windows
+Thumbs.db
+
+build/*.EXE
