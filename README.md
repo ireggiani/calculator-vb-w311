@@ -68,4 +68,3 @@ Compatible with:
 Visual Basic 3.0 (1993) targeted 16-bit Windows systems.
 This project intentionally preserves Win3.x dialog behavior,
 including default button handling and arrow-key navigation.
-# calculator-vb-w311
